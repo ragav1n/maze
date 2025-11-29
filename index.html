@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ORACLE-9: SYSTEM SHOCK</title>
+    <link rel="stylesheet" href="style.css">
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+                "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+            }
+        }
+    </script>
+</head>
+<body>
+    <div class="scanlines"></div>
+    <div class="vignette"></div>
+
+    <div id="ui-layer">
+        <div class="top-bar">
+            <div id="objectives">
+                <h3>System Tasks</h3>
+                <ul id="mission-list">
+                    <li id="obj-1" class="active">Locate & Disable Laser Grids</li>
+                    <li id="obj-2">Decrypt Data Nodes (0/3)</li>
+                    <li id="obj-3">Breach Mainframe</li>
+                </ul>
+            </div>
+            <div id="mini-map-container">
+                <canvas id="mini-map" width="150" height="150"></canvas>
+            </div>
+        </div>
+
+        <div id="center-reticle"></div>
+        
+        <div id="interaction-container">
+            <div id="interaction-prompt">[ HOLD E ] TO HACK</div>
+            <div id="hack-bar-bg"><div id="hack-bar-fill"></div></div>
+        </div>
+
+        <div id="log-container">
+            <div id="story-log">SYSTEM ONLINE...</div>
+            <div id="log-history"></div>
+        </div>
+    </div>
+
+    <div id="start-screen">
+        <h1>ORACLE-9</h1>
+        <p>V 2.0 // INCURSION PROTOCOL</p>
+        <button id="start-btn">INITIALIZE</button>
+        <div class="controls-hint">WASD: Move | MOUSE: Look | HOLD 'E': Hack/Interact</div>
+    </div>
+
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>
